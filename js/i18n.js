@@ -196,6 +196,7 @@ const T = {
   "Setembro": ["September", "Septiembre"],
   "Atendimentos": ["Appointments", "Atenciones"],
   "Outubro": ["October", "Octubre"],
+  "Dezembro": ["December", "Diciembre"],
   "Curso VIP Sentir": ["VIP Sentir course", "Curso VIP Sentir"],
   "16 a 17": ["16–17", "16 a 17"],
   "18 a 24": ["18–24", "18 a 24"],
